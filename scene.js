@@ -11,6 +11,7 @@ export const PARAMS = {
   treeScale: 1.0,
   snowCount: 900,
   trainSpeed: 1.0,
+  showTrain: false,
   skyColor: 0x2b4a73,
   mountainColor: 0x8fa8c4,
 };
@@ -253,6 +254,7 @@ export function createScene(THREE) {
     w.position.x = -6.4 - i * 5.6;
     train.add(w);
   });
+  train.visible = PARAMS.showTrain;
   scene.add(train);
 
   // بخار المدخنة: كرات شفافة تكبر وتصعد، دالة بالفريم
@@ -262,6 +264,7 @@ export function createScene(THREE) {
   });
   for (let i = 0; i < 22; i++) {
     const puff = new THREE.Mesh(new THREE.SphereGeometry(0.4, 10, 8), steamMat.clone());
+    puff.visible = PARAMS.showTrain;
     scene.add(puff);
     steam.push(puff);
   }
