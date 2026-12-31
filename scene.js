@@ -338,4 +338,4 @@ export function createScene(THREE) {
   return { scene, world, train, grid, person, update };
 }
 
-// live-sync check 2
+// live-sync check 3
