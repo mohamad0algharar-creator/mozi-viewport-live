@@ -11,7 +11,7 @@ export const PARAMS = {
   treeScale: 1.0,
   snowCount: 900,
   trainSpeed: 1.0,
-  showTrain: false,
+  showTrain: true,
   skyColor: 0x2b4a73,
   mountainColor: 0x8fa8c4,
 };
