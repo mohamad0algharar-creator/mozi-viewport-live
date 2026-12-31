@@ -7,7 +7,7 @@
 export const PARAMS = {
   trainColor: 0x1d4d33,      // لون القاطرة
   wagonColors: [0xb03a2e, 0x1f6f6b, 0xd9a441, 0x2e4a7a],
-  treeCount: 90,
+  treeCount: 0,
   treeScale: 1.0,
   snowCount: 900,
   trainSpeed: 1.0,
